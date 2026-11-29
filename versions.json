@@ -129,6 +129,12 @@
           "file": "cadcraft-0.20.1-linux-x86_64.AppImage",
           "bin": "cadcraft",
           "hash": "sha256-56XSRFAP5FzKv6hcYywl7NofsDeZwxjZrVQfZbFQ548="
+        },
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "cadcraft-0.21.0-linux-x86_64.AppImage",
+          "bin": "cadcraft",
+          "hash": "sha256-/0EjR48Y5afp0GeMHdkTHt5yho8r/UIB4JuJvpxcde4="
         }
       }
     },
@@ -256,6 +262,12 @@
           "file": "deckcraft-0.19.1-linux-x86_64.AppImage",
           "bin": "deckcraft",
           "hash": "sha256-gpXQ+3lbvQx6uK6XzfCZPh5s8U2QqsNaq3i4Ftzaov4="
+        },
+        "0.20.0": {
+          "tag": "v0.20.0",
+          "file": "deckcraft-0.20.0-linux-x86_64.AppImage",
+          "bin": "deckcraft",
+          "hash": "sha256-VTQ/s7Lcsf/KNWI7D4Mhze5ZY57frSxmowv7qWAFjtA="
         }
       }
     },
@@ -413,6 +425,12 @@
           "file": "designcraft-0.21.1-linux-x86_64.AppImage",
           "bin": "designcraft",
           "hash": "sha256-uwj2OcoDbaDScayh8fTJvXEUFcT34IW8G/Qtex9uDAM="
+        },
+        "0.22.0": {
+          "tag": "v0.22.0",
+          "file": "designcraft-0.22.0-linux-x86_64.AppImage",
+          "bin": "designcraft",
+          "hash": "sha256-+EjUZ+RixAjcqxZtcPTBtKhHzA0pdeWTRB8D11Kn76Q="
         }
       }
     },
@@ -588,6 +606,12 @@
           "file": "effectcraft-0.25.1-linux-x86_64.AppImage",
           "bin": "effectcraft",
           "hash": "sha256-faFPXKggJ+LLcJ3JGAbHDOQf9DKt8n0tCjeInSG3obo="
+        },
+        "0.26.0": {
+          "tag": "v0.26.0",
+          "file": "effectcraft-0.26.0-linux-x86_64.AppImage",
+          "bin": "effectcraft",
+          "hash": "sha256-NLs6oo4HrZEGUTN7VkiNjyMeXo/GQ9pmeCeeZgeyXos="
         }
       }
     },
@@ -860,6 +884,12 @@
           "file": "filmcraft-0.20.1-linux-x86_64.AppImage",
           "bin": "filmcraft",
           "hash": "sha256-SiWuyy6UgbZec1NSi8qeSoxTiN1V8Uhv/mRQLgi9+gI="
+        },
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "filmcraft-0.21.0-linux-x86_64.AppImage",
+          "bin": "filmcraft",
+          "hash": "sha256-NHm1QTJfDOtjU6gyKvhbbk8U/gNfMiGQkG+NPPijuaU="
         }
       }
     },
@@ -987,6 +1017,12 @@
           "file": "gridcraft-0.19.1-linux-x86_64.AppImage",
           "bin": "gridcraft",
           "hash": "sha256-WxzhCtbHotOJJJ39JZAQAUqF/OGqQsYn/EzaVxZx4iE="
+        },
+        "0.20.0": {
+          "tag": "v0.20.0",
+          "file": "gridcraft-0.20.0-linux-x86_64.AppImage",
+          "bin": "gridcraft",
+          "hash": "sha256-Hbv48Rp6Ovbf8rfQlBB6JuL/KlAU1fualVNwfA8dIjU="
         }
       }
     },
@@ -1138,6 +1174,12 @@
           "file": "lightcraft-0.21.1-linux-x86_64.AppImage",
           "bin": "lightcraft",
           "hash": "sha256-xCEtoid3oAANnrZshbeGXp6ZEfR6YCB9eFK3wGOtqKk="
+        },
+        "0.22.0": {
+          "tag": "v0.22.0",
+          "file": "lightcraft-0.22.0-linux-x86_64.AppImage",
+          "bin": "lightcraft",
+          "hash": "sha256-/8wsk8ghpJrqXa8/4W5JJQVdBRiJgi5YqxFa7hqjgdM="
         }
       }
     },
@@ -1579,6 +1621,12 @@
           "file": "soundcraft-0.20.1-linux-x86_64.AppImage",
           "bin": "soundcraft",
           "hash": "sha256-TbtAKkE+wqUxA7n6d9Y1bm/usIbZSXXJXmNcdLQ02vg="
+        },
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "soundcraft-0.21.0-linux-x86_64.AppImage",
+          "bin": "soundcraft",
+          "hash": "sha256-JoRKKPuQoEkbnRcKnULBAvdb4tIzQTCbZnof1FzvYhA="
         }
       }
     },
