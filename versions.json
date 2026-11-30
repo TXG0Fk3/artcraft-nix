@@ -739,6 +739,12 @@
           "file": "figcraft-0.18.1-linux-x86_64.AppImage",
           "bin": "figcraft",
           "hash": "sha256-lYaULdYxuWtMVSKYjp6AITkHuAIv+vvKYko/wRrnqek="
+        },
+        "0.19.0": {
+          "tag": "v0.19.0",
+          "file": "figcraft-0.19.0-linux-x86_64.AppImage",
+          "bin": "figcraft",
+          "hash": "sha256-O/VnzbN2zKAq2BP+ewu3Vk4tFOuU/6n4f+1YjnkdW1E="
         }
       }
     },
@@ -1343,6 +1349,12 @@
           "file": "pdfcraft-0.22.0-linux-x86_64.AppImage",
           "bin": "pdfcraft",
           "hash": "sha256-dx9hsHqvjMF+c8sfk/vohSbyewqoL/MtBxDiw3X0kkg="
+        },
+        "0.23.0": {
+          "tag": "v0.23.0",
+          "file": "pdfcraft-0.23.0-linux-x86_64.AppImage",
+          "bin": "pdfcraft",
+          "hash": "sha256-xdNHSqIUITxIDeqw9hFnB4kxeyLcMIwXeAN0Vfpo36o="
         }
       }
     },
@@ -1863,6 +1875,12 @@
           "file": "vectorcraft-0.24.1-linux-x86_64.AppImage",
           "bin": "vectorcraft",
           "hash": "sha256-vc5+gumB+fTtC/JfpvJeb+T6sn6JZB5vlIiZ4BsTpRQ="
+        },
+        "0.25.0": {
+          "tag": "v0.25.0",
+          "file": "vectorcraft-0.25.0-linux-x86_64.AppImage",
+          "bin": "vectorcraft",
+          "hash": "sha256-h+H6nykmIN3w46Bs5+9joyoahDXpu17vWplwsaXT4w0="
         }
       }
     },
