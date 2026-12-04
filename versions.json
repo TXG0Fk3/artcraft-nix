@@ -1899,6 +1899,12 @@
           "file": "vectorcraft-0.25.1-linux-x86_64.AppImage",
           "bin": "vectorcraft",
           "hash": "sha256-osuFlL1/W7rrdLObSjZVYQJ8rNuGsSdczHEhzrz3/vQ="
+        },
+        "0.25.2": {
+          "tag": "v0.25.2",
+          "file": "vectorcraft-0.25.2-linux-x86_64.AppImage",
+          "bin": "vectorcraft",
+          "hash": "sha256-KiDo2H95zOlrJtHt7z5e70Sq+lpoe120KXXdRGXc5Tk="
         }
       }
     },
