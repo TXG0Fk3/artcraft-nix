@@ -2038,6 +2038,18 @@
           "file": "wordcraft-0.19.1-linux-x86_64.AppImage",
           "bin": "wordcraft",
           "hash": "sha256-EBdv+ouLTg0phRbGVrIBlZu4KARE8FnXuIOLamkVkN4="
+        },
+        "0.20.0": {
+          "tag": "v0.20.0",
+          "file": "wordcraft-0.20.0-linux-x86_64.AppImage",
+          "bin": "wordcraft",
+          "hash": "sha256-wcf4dK1rTNz/xiAU6vRPfwtYKWPZamzcNYhsxFzCB0E="
+        },
+        "0.20.1": {
+          "tag": "v0.20.1",
+          "file": "wordcraft-0.20.1-linux-x86_64.AppImage",
+          "bin": "wordcraft",
+          "hash": "sha256-STdTfzVqrCuZSNuVyR4z5uZNUMTL2a338a+giNd/T8A="
         }
       }
     }
