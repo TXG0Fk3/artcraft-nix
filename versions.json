@@ -1736,6 +1736,18 @@
           "file": "texturecraft-0.6.1-linux-x86_64.AppImage",
           "bin": "texturecraft",
           "hash": "sha256-kEdgAW/TdL8J/RtKPIQBy8fmvDy8DUQn43S5v4ExbKY="
+        },
+        "0.7.0": {
+          "tag": "v0.7.0",
+          "file": "texturecraft-0.7.0-linux-x86_64.AppImage",
+          "bin": "texturecraft",
+          "hash": "sha256-/d3CGAqnoUIC6aSowXVXiuuuEZ26Le/Nih/z3vEvFt0="
+        },
+        "0.7.1": {
+          "tag": "v0.7.1",
+          "file": "texturecraft-0.7.1-linux-x86_64.AppImage",
+          "bin": "texturecraft",
+          "hash": "sha256-RNT7XtGg94DORfJbgefmh2MDIxlVytKPQCvilQfPBBg="
         }
       }
     },
