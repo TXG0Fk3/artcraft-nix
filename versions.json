@@ -745,6 +745,12 @@
           "file": "figcraft-0.19.0-linux-x86_64.AppImage",
           "bin": "figcraft",
           "hash": "sha256-O/VnzbN2zKAq2BP+ewu3Vk4tFOuU/6n4f+1YjnkdW1E="
+        },
+        "0.20.0": {
+          "tag": "v0.20.0",
+          "file": "figcraft-0.20.0-linux-x86_64.AppImage",
+          "bin": "figcraft",
+          "hash": "sha256-7qjc0R92fsKsmjAnIcuIIo/TNB2FXJeOK4j/GX1ETAg="
         }
       }
     },
@@ -896,6 +902,12 @@
           "file": "filmcraft-0.21.0-linux-x86_64.AppImage",
           "bin": "filmcraft",
           "hash": "sha256-NHm1QTJfDOtjU6gyKvhbbk8U/gNfMiGQkG+NPPijuaU="
+        },
+        "0.21.1": {
+          "tag": "v0.21.1",
+          "file": "filmcraft-0.21.1-linux-x86_64.AppImage",
+          "bin": "filmcraft",
+          "hash": "sha256-AuSsC2PWfKqpQb3rrGlAhjnc0kiZXxoZ1SW2u8kMkcg="
         }
       }
     },
@@ -1530,6 +1542,12 @@
           "file": "photocraft-0.24.1-linux-x86_64.AppImage",
           "bin": "photocraft",
           "hash": "sha256-8x9cu4+Abx4p55ibAGUziJHpteu2zfvxUAH5IDXGzhU="
+        },
+        "0.24.2": {
+          "tag": "v0.24.2",
+          "file": "photocraft-0.24.2-linux-x86_64.AppImage",
+          "bin": "photocraft",
+          "hash": "sha256-H8WNr6WY0K4KlO428X2s5QHDhtgF5OaE/ABs8Yo10lo="
         }
       }
     },
@@ -1911,6 +1929,12 @@
           "file": "vectorcraft-0.25.2-linux-x86_64.AppImage",
           "bin": "vectorcraft",
           "hash": "sha256-KiDo2H95zOlrJtHt7z5e70Sq+lpoe120KXXdRGXc5Tk="
+        },
+        "0.25.3": {
+          "tag": "v0.25.3",
+          "file": "vectorcraft-0.25.3-linux-x86_64.AppImage",
+          "bin": "vectorcraft",
+          "hash": "sha256-3gewiNVkW1x5t0c/FYQTd8ga3krgGG3Gw2SkfNknF0Q="
         }
       }
     },
@@ -2056,6 +2080,12 @@
           "file": "wordcraft-0.20.1-linux-x86_64.AppImage",
           "bin": "wordcraft",
           "hash": "sha256-STdTfzVqrCuZSNuVyR4z5uZNUMTL2a338a+giNd/T8A="
+        },
+        "0.20.2": {
+          "tag": "v0.20.2",
+          "file": "wordcraft-0.20.2-linux-x86_64.AppImage",
+          "bin": "wordcraft",
+          "hash": "sha256-2ToHht8YzPFyEyn7j3zm6OW1W2kYMDDi+AdYfL6n9JA="
         }
       }
     }
