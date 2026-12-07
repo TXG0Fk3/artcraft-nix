@@ -28,8 +28,11 @@ KNOWN_LIBS = {
     "library",
 }
 # The last "lib" before ".so": binaries also embed distro package hints that
-# run together (e.g. "libvulkan1vulkan-loaderlibEGL.so.1").
-SONAME = re.compile(rb"(lib(?:(?!lib)[A-Za-z0-9_+-])+)\.so")
+# run together (e.g. "libvulkan1vulkan-loaderlibEGL.so.1"). Require ".so" to end
+# the name (optionally followed by a version): embedded data can otherwise run
+# two unrelated strings together, as in TextureCraft's
+# "library_geometriKHR_materials_shfo.solid_pressed".
+SONAME = re.compile(rb"(lib(?:(?!lib)[A-Za-z0-9_+-])+)\.so(?![A-Za-z0-9_+-])")
 
 
 def attr(app, version=None):
