@@ -1554,6 +1554,12 @@
           "file": "photocraft-0.24.3-linux-x86_64.AppImage",
           "bin": "photocraft",
           "hash": "sha256-0bLMmcyryPljP5gt95+n0WqTEgq2txBLUlbQdAWsbLc="
+        },
+        "0.24.4": {
+          "tag": "v0.24.4",
+          "file": "photocraft-0.24.4-linux-x86_64.AppImage",
+          "bin": "photocraft",
+          "hash": "sha256-8O4VzeTKO5iCR30mtudEWQXugw6/ceLWqY9SamdKLCc="
         }
       }
     },
@@ -2110,6 +2116,12 @@
           "file": "wordcraft-0.20.2-linux-x86_64.AppImage",
           "bin": "wordcraft",
           "hash": "sha256-2ToHht8YzPFyEyn7j3zm6OW1W2kYMDDi+AdYfL6n9JA="
+        },
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "wordcraft-0.21.0-linux-x86_64.AppImage",
+          "bin": "wordcraft",
+          "hash": "sha256-yu6rLrOOsom1VmcMVl95K62Y/+WH26BF96fCgeEH+GM="
         }
       }
     }
