@@ -1560,6 +1560,12 @@
           "file": "photocraft-0.24.4-linux-x86_64.AppImage",
           "bin": "photocraft",
           "hash": "sha256-8O4VzeTKO5iCR30mtudEWQXugw6/ceLWqY9SamdKLCc="
+        },
+        "0.24.5": {
+          "tag": "v0.24.5",
+          "file": "photocraft-0.24.5-linux-x86_64.AppImage",
+          "bin": "photocraft",
+          "hash": "sha256-YdOyOq3cAgi/zvvwa4N67+HGtnkC67NlkEHKbSgtYAw="
         }
       }
     },
@@ -1766,6 +1772,12 @@
           "file": "texturecraft-0.7.2-linux-x86_64.AppImage",
           "bin": "texturecraft",
           "hash": "sha256-PsZekFxUVGHRyExnfV5udcNzseaRjnHIUul8zbi/Q+Y="
+        },
+        "0.7.3": {
+          "tag": "v0.7.3",
+          "file": "texturecraft-0.7.3-linux-x86_64.AppImage",
+          "bin": "texturecraft",
+          "hash": "sha256-wfrXvBjQr2A6vESxuTLUe9Wfv5ftBK4LnDEfi2LjSgw="
         }
       }
     },
