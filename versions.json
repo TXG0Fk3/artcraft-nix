@@ -1198,6 +1198,12 @@
           "file": "lightcraft-0.22.0-linux-x86_64.AppImage",
           "bin": "lightcraft",
           "hash": "sha256-/8wsk8ghpJrqXa8/4W5JJQVdBRiJgi5YqxFa7hqjgdM="
+        },
+        "0.23.0": {
+          "tag": "v0.23.0",
+          "file": "lightcraft-0.23.0-linux-x86_64.AppImage",
+          "bin": "lightcraft",
+          "hash": "sha256-P/ZngDNl+Shoogyjrp9x+7PeUcNvZ3z2LuqWv94SNgY="
         }
       }
     },
