@@ -751,6 +751,12 @@
           "file": "figcraft-0.20.0-linux-x86_64.AppImage",
           "bin": "figcraft",
           "hash": "sha256-7qjc0R92fsKsmjAnIcuIIo/TNB2FXJeOK4j/GX1ETAg="
+        },
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "figcraft-0.21.0-linux-x86_64.AppImage",
+          "bin": "figcraft",
+          "hash": "sha256-y7pC5vkXPGjnbbv7weoI4L6XNhkbh2NTrjnpbg5EHic="
         }
       }
     },
