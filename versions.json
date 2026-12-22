@@ -2025,6 +2025,12 @@
           "file": "vectorcraft-0.26.0-linux-x86_64.AppImage",
           "bin": "vectorcraft",
           "hash": "sha256-kar6p41Xpb9p0kmYHmuyqzwOR5b+J4lFaUqyzfZJxVg="
+        },
+        "0.27.0": {
+          "tag": "v0.27.0",
+          "file": "vectorcraft-0.27.0-linux-x86_64.AppImage",
+          "bin": "vectorcraft",
+          "hash": "sha256-H5nN5jWGRkmxZkAFke9amK8WF6h5ZmtahfNZsJD8XyU="
         }
       }
     },
