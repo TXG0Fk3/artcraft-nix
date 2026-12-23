@@ -21,7 +21,6 @@ let
       inherit app version;
       info = data.apps.${app};
       release = data.apps.${app}.versions.${version};
-      inherit (data) mirrors;
     });
 
   newest = versions: lib.last (lib.sort lib.versionOlder versions);

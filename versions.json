@@ -1,9 +1,4 @@
 {
-  "mirrors": {
-    "github": "ipeglin/artcraft-nix",
-    "gitlab": "ipeglin/artcraft-nix",
-    "gitlabSources": "ipeglin"
-  },
   "apps": {
     "cadcraft": {
       "title": "CadCraft",

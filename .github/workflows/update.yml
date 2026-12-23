@@ -50,13 +50,3 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "update: $MESSAGE"
           git push
-
-      - name: Push this repo to GitLab
-        if: always() && steps.update.outputs.completed == 'true'
-        env:
-          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
-        run: |
-          [ -n "$GITLAB_TOKEN" ] || exit 0
-          auth=$(printf 'oauth2:%s' "$GITLAB_TOKEN" | base64 -w0)
-          git -c http.extraHeader="Authorization: Basic $auth" \
-            push "https://gitlab.com/$(jq -r .mirrors.gitlab versions.json).git" HEAD:main

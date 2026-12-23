@@ -33,7 +33,6 @@
   version,
   release,
   info,
-  mirrors,
 }:
 
 stdenv.mkDerivation {
@@ -43,15 +42,11 @@ stdenv.mkDerivation {
   src = appimageTools.extract {
     pname = release.bin;
     inherit version;
-    # Upstream first, then this flake's mirrors. fetchurl names the store path
-    # after the file, so `nix-store --add-fixed sha256 <file>` also satisfies
-    # it with no network at all.
+    # Fetch directly from upstream. fetchurl names the store path after the
+    # file, so `nix-store --add-fixed sha256 <file>` also satisfies it with no
+    # network at all.
     src = fetchurl {
-      urls = [
-        "https://github.com/${info.repo}/releases/download/${release.tag}/${release.file}"
-        "https://github.com/${mirrors.github}/releases/download/mirror-${app}/${release.file}"
-        "https://gitlab.com/api/v4/projects/${lib.escapeURL mirrors.gitlab}/packages/generic/${app}/${version}/${release.file}"
-      ];
+      url = "https://github.com/${info.repo}/releases/download/${release.tag}/${release.file}";
       inherit (release) hash;
     };
   };
