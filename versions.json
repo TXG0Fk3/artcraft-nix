@@ -2183,6 +2183,12 @@
           "file": "wordcraft-0.21.0-linux-x86_64.AppImage",
           "bin": "wordcraft",
           "hash": "sha256-yu6rLrOOsom1VmcMVl95K62Y/+WH26BF96fCgeEH+GM="
+        },
+        "0.22.0": {
+          "tag": "v0.22.0",
+          "file": "wordcraft-0.22.0-linux-x86_64.AppImage",
+          "bin": "wordcraft",
+          "hash": "sha256-l24q72pzw3KZJ8tRS4KWj/FvFxCTL48t7WzJfTJ33Xs="
         }
       }
     }
