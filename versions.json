@@ -269,6 +269,12 @@
           "file": "deckcraft-0.20.0-linux-x86_64.AppImage",
           "bin": "deckcraft",
           "hash": "sha256-VTQ/s7Lcsf/KNWI7D4Mhze5ZY57frSxmowv7qWAFjtA="
+        },
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "deckcraft-0.21.0-linux-x86_64.AppImage",
+          "bin": "deckcraft",
+          "hash": "sha256-62irEih+EsbS/5sqjNkoqUT2LjGHYvjMdNeQN6JM3dM="
         }
       }
     },
