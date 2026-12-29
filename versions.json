@@ -1609,6 +1609,12 @@
           "file": "photocraft-0.24.6-linux-x86_64.AppImage",
           "bin": "photocraft",
           "hash": "sha256-mXFV5sDu7IS5ABH10uQJQU1zC55i3BeyA/+xjty4mfo="
+        },
+        "0.25.0": {
+          "tag": "v0.25.0",
+          "file": "photocraft-0.25.0-linux-x86_64.AppImage",
+          "bin": "photocraft",
+          "hash": "sha256-DfdbeNolKy8YTRQNKu8bnDkjMBBdIpbDmIn6uwZj09s="
         }
       }
     },
